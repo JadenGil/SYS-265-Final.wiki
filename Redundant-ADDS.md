@@ -26,11 +26,18 @@ AD01-hubert
 
 IP 172.16.1.12/24
 
+
 DC2:
 
 AD02-hubert
 
 IP 172.16.1.13/24
+
+DNS and Gateway
+
+172.16.1.2
+
+After the computers have
 
 
 
