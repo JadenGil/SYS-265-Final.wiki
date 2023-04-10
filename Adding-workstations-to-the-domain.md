@@ -1,1 +1,0 @@
-on the workstation computer go to control panel > system and security > system > then under the "computer name, domain, and workgroup" section, click on "change settings" > click the "change" button next to the section that says change domain or workgroup name and set the domain name (in this case hubert.local). Repeat for every windows 10 workstation
