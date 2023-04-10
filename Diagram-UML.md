@@ -1,16 +1,20 @@
 
+
+
+
 nwdiag {
+
+  
+  FWteam6;
+
+
   network domains {
+  FWteam6;
   hubert.local;
   hubert2.local;
   
   }
-  network domain {
-      address = "45.x.x.x/24"
 
-      FWteam6[address = "45.x.x.1"];
-
-  }
   
    group {
         color = "#FFAAAA";
@@ -26,7 +30,7 @@ nwdiag {
         hubert2.local;
     }
   network LAN {
-      FWteam6
+     
       address = "172.16.1.x"
       workstation1 [address = "172.16.1.102"];
       workstation2 [address = "172.16.1.103"];
