@@ -82,6 +82,9 @@ Like before you need to go to Manage and select Add Server but now you'll need t
 ## Adding workstations to the domain 
 on the workstation computer go to control panel > system and security > system > then under the "computer name, domain, and workgroup" section, click on "change settings" > click the "change" button next to the section that says change domain or workgroup name and set the domain name (in this case hubert.local). Repeat for every windows 10 workstation
 
+##diagram for milestone1
+
+![image](https://user-images.githubusercontent.com/89803454/230947083-549338af-6e7b-4dd1-b562-bd4ef04dee39.png)
 
 
 
