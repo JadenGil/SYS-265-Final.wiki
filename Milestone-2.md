@@ -35,52 +35,8 @@ Installed MediaWiki
 
 ## Second Diagram 
 ![diagram2](https://user-images.githubusercontent.com/89803454/232542789-6d37eace-3864-4493-bab5-baaca3d77176.png)
-@startuml
 
-skin rose
 
-nwdiag {
-      network domains {
-      hubert.local;
-      hubert2.local
-      
-      
 
-  }
-     network {
-     mgmt2;
-     util;
-     description = "util joined to hubert domain";
-     hubert.local
-     hubert2.local
-    }
-    group {
-    color = "93E9BE";
-    hubert.local;
-    hubert2.local;
-    util;
-    mgmt2;
-  } 
-  network dhcps {
-      mgmt2
-      dhcp1 [address = "172.16.1.10"];
-      dhcp2 [address = "172.16.1.11"];
-      
-  }
-  group {
-      color = "EDA999";  
-      description = "dhcps assign IPs for the systems";
-      dhcp1;
-      wks1;
-      dhcp2;
-      wks2;
-  }    
-  network systems {
-      dhcp1;
-      dhcp2;
-      wks1 [address = "172.16.1.100"];
-      description = "addresses assigned by dhcp services";
-      wks2 [address = "172.16.1.150"];
-}
-@enduml
+
 
