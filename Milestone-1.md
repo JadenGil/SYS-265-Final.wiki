@@ -58,7 +58,7 @@ After the computers have been named and the IPs are set enter Powershell and use
 
 It will prompt you to enter the name of the domain you're creating and a passphrase. After it is done the machine will reset.
 
-AD01 has a domain name of hubert.local and AD02 has a domain name of hubert2.local
+They both use hubert.local
 
 ## Adding MGMT01 to AD01 Domain
 
