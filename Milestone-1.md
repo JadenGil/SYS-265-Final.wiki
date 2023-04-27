@@ -54,7 +54,7 @@ DNS and Gateway
 
 After the computers have been named and the IPs are set enter Powershell and use the following commands:
 
-`Install-WindowsFeature AD-Domain-Services -IncludeManagementTools` and once that downloads type `Install-ADDSForest -DomainName ___.local`
+`Install-WindowsFeature AD-Domain-Services -IncludeManagementTools` and once that downloads type `Install-ADDSForest -DomainName hubert.local` (Only enter the second command on AD01 it won't work on AD02)
 
 It will prompt you to enter the name of the domain you're creating and a passphrase. After it is done the machine will reset.
 
