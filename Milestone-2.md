@@ -51,6 +51,28 @@ and
 
 You can now ssh into all other boxes on the server 
 
+once finished create an ansible directory in the home/user directory and a roles directory in the ansible directory
+
+![image](https://user-images.githubusercontent.com/90208715/234969007-e3263b2b-e08d-4178-aef8-28a258ff2799.png)
+
+Make sure to uncomment this ^^^
+
+after that is done you'll want an inventory.txt file in the ansible directory that looks like this:
+
+![image](https://user-images.githubusercontent.com/90208715/234969277-b235f852-df1b-4595-b6dd-cd8ff00fa03d.png)
+
+You can then run `ansible linux -i inventory.txt -m ping` and the output should look like this:
+
+![image](https://user-images.githubusercontent.com/90208715/234969687-c4156327-5d24-4aea-b0b5-22156cdb5bbd.png)
+
+You'll wanna update inventory.txt to look like this:
+
+
+
+
+after these are created go into the ansible.cfg file in the /etc/ansible directory and make this change to the file (screen shot below)
+
+image
 
 
 
