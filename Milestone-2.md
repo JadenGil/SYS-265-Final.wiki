@@ -67,12 +67,26 @@ You can then run `ansible linux -i inventory.txt -m ping` and the output should 
 
 You'll wanna update inventory.txt to look like this:
 
+![image](https://user-images.githubusercontent.com/90208715/234969902-c6c13956-055d-4292-8064-59c55d525622.png)
+
+in order for this to work you wanna run the following command in powershell on all of the windows boxes:
 
 
+`Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`
 
-after these are created go into the ansible.cfg file in the /etc/ansible directory and make this change to the file (screen shot below)
+`Start-Service sshd`
 
-image
+`Set-Service -Name sshd -StartupType 'Automatic'`
+
+`Set the default shell to powershell with these commands`
+
+`Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true`
+
+`New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`
+
+once installed you can run `ansible windows -i inventory.txt -m win_ping - admnistrator@hubert.local --ask-pass` and the output should look like this:
+
+![image](https://user-images.githubusercontent.com/90208715/234970477-98be99e0-592f-446c-8aa6-3e76e5d77b90.png)
 
 
 
