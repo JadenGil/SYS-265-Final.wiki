@@ -60,7 +60,7 @@ It will prompt you to enter the name of the domain you're creating and a passphr
 
 They both use hubert.local
 
-## Adding MGMT01 to AD01 Domain
+## Adding MGMT01 to the Domain
 
 First, you'll want to change the DNS server to 172.16.1.12 for this to work. Once the IP Address is changed enter server manager and select the "Manage" drop-down tab in the top right corner. Within the dropdown menu select "Add Servers" and search in the "Domain Controllers" location and select "Find Now" AD01 will show up. From there you just need to select the system, click on the arrow icon and hit "OK"
 
@@ -75,12 +75,12 @@ The domain hubert.local is now successfully added!
 
 ## Adding MGMT to AD02 Domain 
 
-Like before you need to go to Manage and select Add Server but now you'll need to select DNS and enter the IP address of AD02 in this case it is 172.16.1.13. the same steps from above should be followed from there (The server will not need promotion)
+Like before you need to go to Manage and select Add Server all of the steps will be the exact same as before
 
-![added](https://user-images.githubusercontent.com/90208715/230469049-6c2a5548-0426-4844-894e-2be63b41db68.PNG)
+
 
 ## Adding workstations to the domain 
-on the workstation computer go to control panel > system and security > system > then under the "computer name, domain, and workgroup" section, click on "change settings" > click the "change" button next to the section that says change domain or workgroup name and set the domain name (in this case hubert.local). Repeat for every windows 10 workstation
+on the workstation computer go to control panel > system and security > system > then under the "computer name, domain, and workgroup" section, click on "change settings" > click the "change" button next to the section that says change domain or workgroup name and set the domain name to hubert.local. Repeat for every Windows 10 workstation
 
 ## Diagram for milestone1
 
