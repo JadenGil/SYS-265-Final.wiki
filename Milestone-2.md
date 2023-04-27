@@ -1,5 +1,13 @@
 Michael Coyne and Jaden Gilmond
 
+
+***
+
+Link to video
+
+***
+
+
 ## DHCP
 
 To install DHCP you need to use the command `sudo yum install dhcp` on both DHCP systems
