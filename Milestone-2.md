@@ -88,6 +88,18 @@ once installed you can run `ansible windows -i inventory.txt -m win_ping - admni
 
 ![image](https://user-images.githubusercontent.com/90208715/234970477-98be99e0-592f-446c-8aa6-3e76e5d77b90.png)
 
+## Ansible playbook
+
+for this demonstration I installed VIM onto util
+
+My playbook looked like this:
+
+![image](https://user-images.githubusercontent.com/90208715/235008949-7e389558-cccc-49af-804d-31f8a292bdfa.png)
+
+
+and I ran `ansible-playbook js.yml` and it gave me this output:
+
+![image](https://user-images.githubusercontent.com/90208715/235009071-a0f5fec5-5c98-4f2a-b9aa-54a94dd3d174.png)
 
 
 ## Docker Mediawiki installation
