@@ -101,6 +101,16 @@ and I ran `ansible-playbook js.yml` and it gave me this output:
 
 ![image](https://user-images.githubusercontent.com/90208715/235009071-a0f5fec5-5c98-4f2a-b9aa-54a94dd3d174.png)
 
+## Ansible PLybook install using apt
+
+I chose to install Nginx on docker using apt in an ansible playbook
+
+![image](https://user-images.githubusercontent.com/90208715/235013384-4362dc67-2ec7-4fd6-bc97-dccee8f276a3.png)
+
+
+this was the successful output:
+
+![image](https://user-images.githubusercontent.com/90208715/235012980-447e1349-6eb5-41df-91a2-5ba60960ed33.png)
 
 ## Docker Mediawiki installation
 
