@@ -130,7 +130,9 @@ Installed MediaWiki
 
 
 ## Second Diagram 
-![diagram2](https://user-images.githubusercontent.com/89803454/232542789-6d37eace-3864-4493-bab5-baaca3d77176.png)
+
+![image](https://user-images.githubusercontent.com/90208715/235173449-f75bffd9-95d5-43cb-9790-b1a6c1fa0499.png)
+
 
 
 
