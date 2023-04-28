@@ -84,7 +84,7 @@ on the workstation computer go to control panel > system and security > system >
 
 ## Diagram for milestone1
 
-![image](https://user-images.githubusercontent.com/89803454/230947083-549338af-6e7b-4dd1-b562-bd4ef04dee39.png)
+![image](https://user-images.githubusercontent.com/90208715/235172995-7e756c2a-58f7-4b61-a6a8-ccfd6f9d38e2.png)
 
 
 
