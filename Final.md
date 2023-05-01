@@ -213,6 +213,8 @@ Installed MediaWiki
 
 ![image](https://user-images.githubusercontent.com/90208715/235173449-f75bffd9-95d5-43cb-9790-b1a6c1fa0499.png)
 
+## final diagram
+![FINAL DIAGRAM sys265](https://user-images.githubusercontent.com/89803454/235406608-6b9d2619-16b3-4da2-bdeb-82c68423c0d3.png)
 
 
 
